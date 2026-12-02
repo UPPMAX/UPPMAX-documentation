@@ -109,7 +109,7 @@ You can transfer files to Bianca by:
 
 ### 4a. Transfer individual files to Bianca
 
-On local computer, do:
+Keep the terminal that mounted the wharf (in the previous step) open. Start a second terminal on your local computer. In that new terminal, do:
 
 ```bash
 rsync [my_local_file] [username]@transit.uppmax.uu.se:[project_id]
@@ -133,7 +133,7 @@ The files can now be found in [your wharf folder](../cluster_guides/wharf.md).
 
 ### 4b. Transfer all files in a folder to Bianca
 
-On local computer, do:
+Keep the terminal that mounted the wharf (in the previous step) open. Start a second terminal on your local computer. In that new terminal, do:
 
 ```bash
 rsync --recursive my_folder [username]@transit.uppmax.uu.se:[project_id]
@@ -167,7 +167,7 @@ You can transfer files from Bianca to your local computer by:
 
 ## 5a. Transfer individual files from Bianca to your local computer
 
-On your local computer, do:
+Keep the terminal that mounted the wharf (in step 3) open. Start a second terminal on your local computer. In that new terminal, do:
 
 ```bash
 rsync [username]@transit.uppmax.uu.se:[project_id]/[file_in_wharf] .
@@ -200,7 +200,7 @@ To copy the individual files in your wharf to your local computer.
     We assume your follow good [wharf](../cluster_guides/wharf.md) hygiene,
     i.e. your [wharf](../cluster_guides/wharf.md) folder is mostly empty most of the time.
 
-On your local computer, do:
+Keep the terminal that mounted the wharf (in step 3) open. Start a second terminal on your local computer. In that new terminal, do:
 
 ```bash
 rsync --recursive [username]@transit.uppmax.uu.se:[project_id] .
