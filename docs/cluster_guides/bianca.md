@@ -3,6 +3,8 @@ tags:
   - Bianca
   - cluster
   - sensitive data
+search:
+  boost: 1
 ---
 
 # Bianca
