@@ -21,7 +21,7 @@ how to fix Slurm errors.
 
 ## `sbatch` (and `interactive`) on Bianca
 
-`sbatch` (and `interactive`) work the same as on [Pelle](pelle.md).
+`sbatch` (and `interactive`) work the same on all UPPMAX HPC clusters.
 
 ???- question "Want to start an interactive session?"
 
@@ -115,6 +115,23 @@ echo "Hello"
 
 Again, what is shown here is a minimal use of `sbatch`.
 See the [general page on Slurm](slurm.md).
+
+## Scheduling an interactive job
+
+Command                                                                                |Session duration
+---------------------------------------------------------------------------------------|------------------------------------
+`interactive -A sens2025560`                                                           |CPUs, maximum 12 hours
+`interactive -A sens2025560 --qos=short`                                               |CPUs, maximum 15 minutes
+`interactive -A sens2025560 --qos=normal`                                              |CPUs, maximum 1 hour
+`interactive -A sens202556  --qos=interact`                                            |CPUs, maximum 12 hours
+`interactive -A sens2025560 -C gpu --gpus=1 --gpus-per-node=1`                         |GPUs, maximum 12 hours
+`interactive -A sens2025560 -C gpu --gpus=1 --gpus-per-node=1 --qos=short`             |GPUs, maximum 15 minutes
+`interactive -A sens2025560 -C gpu --gpus=1 --gpus-per-node=1 --qos=normal`            |GPUs, maximum 1 hour
+:warning: `interactive -A sens2025560 -C gpu --gpus=1 --gpus-per-node=1 --qos=interact`|:warning: **CPUs**, maximum 12 hours
+
+## Scheduling CPUs
+
+## Scheduling GPUs
 
 ## Bianca's Quality of Service flags
 
