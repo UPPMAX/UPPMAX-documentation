@@ -118,7 +118,7 @@ See the [general page on Slurm](slurm.md).
 
 ## Scheduling an interactive job
 
-Command                                                                                |Session duration
+Command                                                                                |Description
 ---------------------------------------------------------------------------------------|------------------------------------
 `interactive -A sens2025560`                                                           |CPUs, maximum 12 hours
 `interactive -A sens2025560 --qos=short`                                               |CPUs, maximum 15 minutes
@@ -129,9 +129,39 @@ Command                                                                         
 `interactive -A sens2025560 -C gpu --gpus=1 --gpus-per-node=1 --qos=normal`            |GPUs, maximum 1 hour
 :warning: `interactive -A sens2025560 -C gpu --gpus=1 --gpus-per-node=1 --qos=interact`|:warning: **CPUs**, maximum 12 hours
 
+## Partitions on Bianca
+
+Partition|Description                                                                     |Example
+---------|--------------------------------------------------------------------------------|--------
+`core`   |(Default) For jobs using one or more cores (16 or less cores)                   |`sbatch -A sens2025560 --partition core`
+`node`   |For booking one or more full nodes                                              |`sbatch -A sens2025560 --partition node`
+`devel`  |Development and quick testing jobs (max 2 nodes, up to 1 hour, 1 job at a time) |:warning: `sbatch -A sens2025560 --partition devel` does not work
+`devcore`|Development and quick testing jobs at the core level (up to 1 hour)             |`sbatch -A sens2025560 --partition devcore`
+
 ## Scheduling CPUs
 
+Command                                                                                   |Description
+------------------------------------------------------------------------------------------|------------------------------------
+`sbatch -A sens2025560 my_job.sh`                                                         |1 CPU core, max 10 minutes
+`sbatch -A sens2025560 --partition core`                                                  |1 CPU core, max 10 minutes
+`sbatch -A sens2025560 --partition core --time=240:00:00`                                 |1 CPU core, max 240 hours
+`sbatch -A sens2025560 --partition node my_job.sh`                                        |1 CPU node, max 10 minutes
+`sbatch -A sens2025560 --partition node my_job.sh --time=240:00:00`                       |1 CPU node, max 240 hours
+`sbatch -A sens2025560 --partition devel my_job.sh`                                       |:warning: does not work
+`sbatch -A sens2025560 --partition devcore my_job.sh`                                     |1 CPU core, max 10 minutes
+`sbatch -A sens2025560 --partition devcore my_job.sh --time=01:00:00`                     |1 CPU core, max 1 hour
+
 ## Scheduling GPUs
+
+Command                                                                              |Description
+-------------------------------------------------------------------------------------|------------------------------------
+`sbatch -A sens2025560 -C gpu`                                                       |1 GPU, maximum 10 minutes
+`sbatch -A sens2025560 -C gpu --gpus=1 --gpus-per-node=1`                            |1 GPU, maximum 10 minutes
+`sbatch -A sens2025560 -C gpu --gpus=1 --gpus-per-node=1 --time=12:00:00`            |1 GPU, maximum 12 hours
+`sbatch -A sens2025560 -C gpu --gpus=1 --gpus-per-node=1 --qos=short`                |1 GPU, maximum 10 minutes
+`sbatch -A sens2025560 -C gpu --gpus=1 --gpus-per-node=1 --qos=short --time=0:15:00` |1 GPU, maximum 15 minutes
+`sbatch -A sens2025560 -C gpu --gpus=1 --gpus-per-node=1 --qos=normal`               |1 GPU, maximum 10 minutes
+`sbatch -A sens2025560 -C gpu --gpus=1 --gpus-per-node=1 --qos=normal --time=1:00:00`|1 GPU, maximum 1 hour
 
 ## Bianca's Quality of Service flags
 
