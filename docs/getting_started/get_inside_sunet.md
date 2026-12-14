@@ -56,9 +56,6 @@ flowchart TD
     outside-->|Use a VPN|inside_using_vpn
     outside-->|Login to Rackham|inside_using_rackham
 
-    %% Inside SUNET
-    physically_inside-.->inside_using_rackham
-    physically_inside-.->inside_using_vpn
 ```
 
 ## Physically move inside SUNET
