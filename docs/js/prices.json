@@ -14,20 +14,20 @@
 		},
 		"gpu-small": {
 			"price": 0.40,
-			"multiplier": 12000,
-			"input_unit": "x 1000 GPU-h/month",
+			"multiplier": 12,
+			"input_unit": "GPU-h/month",
 			"price_unit": "SEK/GPU-hour"
 		},
 		"gpu-medium": {
 			"price": 2.75,
-			"multiplier": 12000,
-			"input_unit": "x 1000 GPU-h/month",
+			"multiplier": 12,
+			"input_unit": "GPU-h/month",
 			"price_unit": "SEK/GPU-hour"
 		},
 		"gpu-large": {
 			"price": 11.50,
-			"multiplier": 12000,
-			"input_unit": "x 1000 GPU-h/month",
+			"multiplier": 12,
+			"input_unit": "GPU-h/month",
 			"price_unit": "SEK/GPU-hour"
 		},
 		"proj-storage": {
@@ -52,20 +52,20 @@
 		},
 		"gpu-small": {
 			"price": 0.50,
-			"multiplier": 12000,
-			"input_unit": "x 1000 GPU-h/month",
+			"multiplier": 12,
+			"input_unit": "GPU-h/month",
 			"price_unit": "SEK/GPU-hour"
 		},
 		"gpu-medium": {
 			"price": 3.20,
-			"multiplier": 12000,
-			"input_unit": "x 1000 GPU-h/month",
+			"multiplier": 12,
+			"input_unit": "GPU-h/month",
 			"price_unit": "SEK/GPU-hour"
 		},
 		"gpu-large": {
 			"price": 14.00,
-			"multiplier": 12000,
-			"input_unit": "x 1000 GPU-h/month",
+			"multiplier": 12,
+			"input_unit": "GPU-h/month",
 			"price_unit": "SEK/GPU-hour"
 		},
 		"proj-storage": {
@@ -90,20 +90,20 @@
 		},
 		"gpu-small": {
 			"price": 0.60,
-			"multiplier": 12000,
-			"input_unit": "x 1000 GPU-h/month",
+			"multiplier": 12,
+			"input_unit": "GPU-h/month",
 			"price_unit": "SEK/GPU-hour"
 		},
 		"gpu-medium": {
 			"price": 4.00,
-			"multiplier": 12000,
-			"input_unit": "x 1000 GPU-h/month",
+			"multiplier": 12,
+			"input_unit": "GPU-h/month",
 			"price_unit": "SEK/GPU-hour"
 		},
 		"gpu-large": {
 			"price": 16.50,
-			"multiplier": 12000,
-			"input_unit": "x 1000 GPU-h/month",
+			"multiplier": 12,
+			"input_unit": "GPU-h/month",
 			"price_unit": "SEK/GPU-hour"
 		},
 		"proj-storage": {
